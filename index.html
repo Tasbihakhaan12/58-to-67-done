@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM Assignment 58-67</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-inner">
+            <div class="header-title">
+                <span class="flower">✿</span>
+                <span>DOM Assignment</span>
+            </div>
+            <span class="header-sub">Tasks 58 – 67</span>
+        </div>
+    </header>
+
+    <!-- TABS -->
+    <nav class="tab-nav">
+        <button class="tab-btn active" onclick="showTab('q1', this)">Question 1</button>
+        <button class="tab-btn" onclick="showTab('q2', this)">Question 2</button>
+    </nav>
+
+    <!-- QUESTION 1 -->
+    <div id="q1" class="tab-section active">
+        <div class="page-inner">
+
+            <div class="section-title">
+                <span class="q-label">Q1</span>
+                <h2>DOM Selection &amp; Manipulation</h2>
+            </div>
+
+            <!-- Given HTML from PDF -->
+            <div class="card given-html">
+                <p class="card-eyebrow">Given HTML — </p>
+
+                <h1 class="dom-heading">DOM</h1>
+
+                <div id="form-content" class="content">
+                    <label for="first-name">First Name</label>
+                    <input type="text" id="first-name" />
+
+                    <label for="last-name">Last Name</label>
+                    <input type="text" id="last-name" />
+
+                    <label for="email">Email</label>
+                    <input type="text" id="email" />
+                </div>
+
+                <div id="main-content" class="content">
+                    <p class="render">First Name : Tasbiha</p>
+                    <p class="render" id="lastName">Last Name: Zaman</p>
+                    <p class="render">Email : tasbiha@islamicbank.com</p>
+                    <p class="render">Country : Pakistan</p>
+                    <p class="render">contact : +92 300 1234567</p>
+                </div>
+            </div>
+
+            <!-- Result Cards -->
+            <div class="results-grid">
+
+                <div class="card result-card">
+                    <span class="part-tag">Part i</span>
+                    <h3>Get element by id "main-content"</h3>
+                    <pre class="output" id="out1i">Loading...</pre>
+                </div>
+
+                <div class="card result-card">
+                    <span class="part-tag">Part ii</span>
+                    <h3>All child elements of "main-content"</h3>
+                    <pre class="output" id="out1ii">Loading...</pre>
+                </div>
+
+                <div class="card result-card">
+                    <span class="part-tag">Part iii</span>
+                    <h3>innerHTML of all ".render" elements</h3>
+                    <pre class="output" id="out1iii">Loading...</pre>
+                </div>
+
+                <div class="card result-card">
+                    <span class="part-tag">Part iv</span>
+                    <h3>Fill input: first-name via JS</h3>
+                    <pre class="output" id="out1iv">Loading...</pre>
+                </div>
+
+                <div class="card result-card">
+                    <span class="part-tag">Part v</span>
+                    <h3>Fill inputs: last-name &amp; email via JS</h3>
+                    <pre class="output" id="out1v">Loading...</pre>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- QUESTION 2 -->
+    <div id="q2" class="tab-section">
+        <div class="page-inner">
+
+            <div class="section-title">
+                <span class="q-label">Q2</span>
+                <h2>Node Types &amp; Tree Navigation</h2>
+            </div>
+
+            <div class="results-grid">
+
+                <div class="card result-card">
+                    <span class="part-tag">Part i</span>
+                    <h3>Node type of "form-content"</h3>
+                    <pre class="output" id="out2i">Loading...</pre>
+                </div>
+
+                <div class="card result-card">
+                    <span class="part-tag">Part ii</span>
+                    <h3>Node type of "lastName" &amp; its child</h3>
+                    <pre class="output" id="out2ii">Loading...</pre>
+                </div>
+
+                <div class="card result-card">
+                    <span class="part-tag">Part iii</span>
+                    <h3>Update child node of "lastName"</h3>
+                    <pre class="output" id="out2iii">Loading...</pre>
+                </div>
+
+                <div class="card result-card">
+                    <span class="part-tag">Part iv</span>
+                    <h3>First &amp; last child of "main-content"</h3>
+                    <pre class="output" id="out2iv">Loading...</pre>
+                </div>
+
+                <div class="card result-card">
+                    <span class="part-tag">Part v</span>
+                    <h3>Next &amp; previous siblings of "lastName"</h3>
+                    <pre class="output" id="out2v">Loading...</pre>
+                </div>
+
+                <div class="card result-card">
+                    <span class="part-tag">Part vi</span>
+                    <h3>Parent node &amp; type of "email" input</h3>
+                    <pre class="output" id="out2vi">Loading...</pre>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

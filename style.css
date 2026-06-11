@@ -1,0 +1,360 @@
+/* ── TOKENS ── */
+:root {
+    --pink-bg: #FFF0F6;
+    --pink-light: #FFD6E8;
+    --pink-mid: #F472B6;
+    --pink-strong: #DB2777;
+    --pink-dark: #9D174D;
+    --pink-header: #6D1039;
+
+    --white: #FFFFFF;
+
+    /* TEXT — dark enough to always read */
+    --text-black: #1A0010;
+    --text-dark: #3B0A24;
+    --text-mid: #6B1A40;
+    --text-soft: #9D174D;
+
+    --border: #F0B8D4;
+    --output-bg: #FFF7FB;
+    --output-border: #F0B8D4;
+
+    --shadow: 0 3px 16px rgba(219, 39, 119, 0.10);
+    --r-sm: 8px;
+    --r-md: 14px;
+    --r-lg: 20px;
+
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-body: 'Poppins', system-ui, sans-serif;
+    --font-mono: 'Courier New', Courier, monospace;
+}
+
+/* ── RESET ── */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background: var(--pink-bg);
+    color: var(--text-black);
+    min-height: 100vh;
+    line-height: 1.65;
+}
+
+/* ── HEADER ── */
+header {
+    background: var(--pink-header);
+    padding: 0 24px;
+}
+
+.header-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 22px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.header-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-display);
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.flower {
+    font-size: 20px;
+    color: var(--pink-light);
+}
+
+.header-sub {
+    font-size: 12px;
+    color: var(--pink-light);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* ── TABS ── */
+.tab-nav {
+    background: #560C2F;
+    display: flex;
+    padding: 0 24px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.tab-nav::-webkit-scrollbar {
+    display: none;
+}
+
+.tab-btn {
+    padding: 14px 28px;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    color: #F9C8DC;
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 400;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.tab-btn:hover {
+    color: #fff;
+}
+
+.tab-btn.active {
+    color: #fff;
+    border-bottom-color: var(--pink-mid);
+    font-weight: 600;
+}
+
+/* ── SECTION ── */
+.tab-section {
+    display: none;
+}
+
+.tab-section.active {
+    display: block;
+}
+
+.page-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px 64px;
+}
+
+/* ── SECTION TITLE ── */
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 28px;
+}
+
+.q-label {
+    background: var(--pink-strong);
+    color: #fff;
+    font-family: var(--font-display);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 4px 16px;
+    border-radius: 30px;
+}
+
+h2 {
+    font-family: var(--font-display);
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--pink-dark);
+}
+
+/* ── CARD ── */
+.card {
+    background: var(--white);
+    border: 1.5px solid var(--border);
+    border-radius: var(--r-lg);
+    padding: 24px;
+    box-shadow: var(--shadow);
+}
+
+/* ── GIVEN HTML CARD ── */
+.given-html {
+    margin-bottom: 28px;
+}
+
+.card-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--pink-strong);
+    font-weight: 600;
+    border-left: 3px solid var(--pink-mid);
+    padding-left: 10px;
+    margin-bottom: 18px;
+}
+
+.dom-heading {
+    font-family: var(--font-display);
+    font-size: 22px;
+    color: var(--pink-dark);
+    margin-bottom: 18px;
+}
+
+.content {
+    margin-bottom: 16px;
+}
+
+.content label {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text-mid);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-top: 10px;
+    margin-bottom: 4px;
+    margin-right: 6px;
+}
+
+.content input {
+    padding: 8px 12px;
+    background: #FFF5FA;
+    border: 1.5px solid var(--pink-light);
+    border-radius: var(--r-sm);
+    font-family: var(--font-body);
+    font-size: 13px;
+    color: var(--text-black);
+    outline: none;
+    transition: border-color 0.2s;
+    width: 200px;
+}
+
+.content input:focus {
+    border-color: var(--pink-strong);
+}
+
+.content p.render {
+    font-size: 14px;
+    color: var(--text-black);
+    font-weight: 400;
+    padding: 8px 0;
+    border-bottom: 1px dashed var(--border);
+}
+
+.content p.render:last-child {
+    border-bottom: none;
+}
+
+/* ── RESULTS GRID ── */
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 18px;
+}
+
+.result-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.part-tag {
+    display: inline-block;
+    background: var(--pink-dark);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    padding: 4px 14px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    align-self: flex-start;
+}
+
+h3 {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+/* ── OUTPUT BOX ── */
+.output {
+    background: var(--output-bg);
+    border: 1.5px solid var(--output-border);
+    border-radius: var(--r-sm);
+    padding: 14px 16px;
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+
+    /* KEY FIX — always dark text */
+    color: #1A0010;
+
+    line-height: 2;
+    white-space: pre-wrap;
+    word-break: break-all;
+    flex: 1;
+    min-height: 54px;
+}
+
+/* colored spans — all dark enough */
+.output .lbl {
+    color: #831843;
+    font-weight: 700;
+}
+
+/* deep pink label */
+.output .val {
+    color: #1A0010;
+    font-weight: 400;
+}
+
+/* near black value */
+.output .ok {
+    color: #14532d;
+    font-weight: 700;
+}
+
+/* dark green tick */
+.output .node {
+    color: #4c1d95;
+    font-weight: 600;
+}
+
+/* deep purple node type */
+.output .upd {
+    color: #92400e;
+    font-weight: 700;
+}
+
+/* dark amber updated */
+
+/* ── RESPONSIVE ── */
+@media (max-width: 640px) {
+    .results-grid {
+        grid-template-columns: 1fr;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .content input {
+        width: 100%;
+        display: block;
+    }
+
+    .content label {
+        display: block;
+    }
+
+    .given-html {
+        padding: 16px;
+    }
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--pink-light);
+    border-radius: 4px;
+}
